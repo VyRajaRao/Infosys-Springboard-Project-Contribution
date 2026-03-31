@@ -12,7 +12,6 @@ This project is a full-stack AI-powered web application designed to perform text
 
 The system integrates a modern frontend with a scalable backend and external AI services to deliver efficient natural language processing capabilities.
 
----
 
 ## My Contribution
 
@@ -24,31 +23,6 @@ My primary contributions to this project include:
 - Designing a modular and scalable backend architecture  
 - Implementing chunking and preprocessing pipelines for large inputs  
 
----
-
-## Backend Architecture
-
-# AI Text Summarizer Web Application
-
-## Overview
-
-This project is a full-stack AI-powered web application designed to perform text summarization and paraphrasing on large textual inputs. It enables users to input raw text or upload documents, which are processed through an AI pipeline to generate concise summaries, paraphrased content, key points, and derived insights.
-
-The system integrates a modern frontend with a scalable backend and external AI services to deliver efficient natural language processing capabilities.
-
----
-
-## My Contribution
-
-My primary contributions to this project include:
-
-- Backend system design and implementation  
-- Integration with Gemini API for NLP tasks  
-- Development of caching mechanisms to optimize performance  
-- Designing a modular and scalable backend architecture  
-- Implementing chunking and preprocessing pipelines for large inputs  
-
----
 
 ## Backend Architecture
 
@@ -87,7 +61,6 @@ flowchart TD
 - **Performance Optimization**  
   Efficiency is improved through caching mechanisms and chunk-based processing of large inputs.
 
----
 
 ## API Integration (Gemini)
 
